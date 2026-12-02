@@ -14,7 +14,7 @@ Créer une machine virtuelle prête à recevoir Debian 13, avec l'assistant de V
 |---|---|
 | Logiciel | VMware Workstation Pro 25H2 (hyperviseur de type 2) |
 | Système invité | Debian 13.7, 64 bits, ISO `debian-13.7.0-amd64-DVD` |
-| Contexte | TP BTS SIO SISR, H3 Hitema, décembre 2026 |
+| Contexte | TP BTS SIO SISR, H3 Hitema, décembre 2025 |
 | Compétences | 5.2 Déployer un service · 6.1 Mettre en place son environnement d'apprentissage |
 
 ## ✅ Prérequis
